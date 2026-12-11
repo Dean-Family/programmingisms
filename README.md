@@ -35,7 +35,7 @@ Models are encouraged to use the terminology when useful, explain it when needed
 
 ## Why this exists
 
-The project began with an agent coordination problem during a Terraform investigation: concerns raised during a handoff were not reliably reaching the agent that needed to act on them. An explicit analogy to compiler warning flags established a shared convention that the planning agent then reused when communicating with the coding agent.
+The project began with an unresolved disagreement during a Terraform investigation. Cursor relayed Terraform's reported remote state persistence, while the Implementation Room told the human that Cursor had to be wrong. The human established a shared convention using GNU compiler warning flags, which the Implementation Room taught to Cursor. The two agents began exchanging warnings, investigating disagreements and escalating unresolved questions to the human. Once the relevant information was available, they jointly endorsed communications to the Control Room, which agreed with their assessment.
 
 That anecdote motivates a broader question: can a shared repertoire of engineered expressions improve communication between humans and models, and in turn teach humans useful ways to think?
 
