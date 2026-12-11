@@ -35,7 +35,11 @@ Models are encouraged to use the terminology when useful, explain it when needed
 
 ## Why this exists
 
-The project began with an unresolved disagreement during a Terraform investigation. Cursor relayed Terraform's reported remote state persistence, while the Implementation Room told the human that Cursor had to be wrong. The human established a shared convention using GNU compiler warning flags, which the Implementation Room taught to Cursor. The two agents began exchanging warnings, investigating disagreements and escalating unresolved questions to the human. Once the relevant information was available, they jointly endorsed communications to the Control Room, which agreed with their assessment.
+Programmingisms began during a Terraform investigation in which two AI systems disagreed. The human explained the problem and introduced GNU compiler warning flags (`-Wall -Wextra -Werror`) as a shared operating convention. The agents began exchanging warnings, investigating discrepancies and communicating jointly endorsed findings.
+
+What made the experience remarkable was what happened afterward: the agents continued using the convention in subsequent implementation work, where the originator found it highly useful. Later, introducing `--dry-run` before execution surfaced previously overlooked issues. These were ordinary technical expressions repurposed as a reusable vocabulary for communicating intent.
+
+The original multi-agent setup was the setting of discovery, not a requirement. The same vocabulary can be used in an ordinary chatbot conversation, between agents or in any mixture of human and AI collaboration.
 
 That anecdote motivates a broader question: can a shared repertoire of engineered expressions improve communication between humans and models, and in turn teach humans useful ways to think?
 
