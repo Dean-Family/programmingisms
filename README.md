@@ -1,7 +1,48 @@
 # Programmingisms
 
-A shared vocabulary for humans and language models, borrowed from programming languages, mathematics and other engineered notations.
+**A shared vocabulary for humans and language models, borrowed from programming languages, mathematics and other engineered notations.**
 
-Programmingisms are optional expressions of intent. They complement natural language rather than replace it.
+> Use the language that best expresses the idea, even if the next sentence uses a different one.
 
-This project is under development.
+We have spent generations developing precise ways to express computational ideas. A language model can interpret many of those notations alongside natural language, even when nothing is being compiled or executed.
+
+Programmingisms documents how familiar technical expressions can be used to communicate intent outside their original execution environments.
+
+## Start here
+
+Read **[REFERENCE.md](REFERENCE.md)**. It is the entire portable reference. No installation, dependencies or framework required.
+
+For an immediate example:
+
+```text
+Review this proposal -Wall -Wextra -Werror.
+Flag material uncertainty, preserve the original scope and
+do not report success until the relevant claims are verified.
+```
+
+The first time you introduce the shorthand, explain it. In later messages the shorthand can reinforce or stand in for that explanation. Use it in conversation, in instructions to an agent or when handing work from one model to another.
+
+Other examples: `GOSUB` for a temporary conversational detour, `LEFT JOIN` to reconcile requirements with missing evidence and `with assume(...)` to temporarily explore a hypothesis.
+
+## Use it
+
+- Paste the reference into a chat or attach it as context.
+- Vendor it into a project and explicitly direct agents to read it (for example, in AGENTS.md).
+- Reference a pinned revision in an agent handoff, making sure the receiving agent can retrieve it.
+- Borrow individual idioms without adopting the rest.
+
+Models are encouraged to use the terminology when useful, explain it when needed and mix it with ordinary prose. Nothing here requires valid syntax or deterministic interpretation. A reference is not a permission system.
+
+## Why this exists
+
+The project began with an agent coordination problem during a Terraform investigation: concerns raised during a handoff were not reliably reaching the agent that needed to act on them. An explicit analogy to compiler warning flags established a shared convention that the planning agent then reused when communicating with the coding agent.
+
+That anecdote motivates a broader question: can a shared repertoire of engineered expressions improve communication between humans and models, and in turn teach humans useful ways to think?
+
+Read [the origin case](docs/case-studies.md), [the philosophy](docs/philosophy.md), [related literature](docs/literature.md) and [proposed experiments](docs/experiments.md) for the background. None is required to use the reference.
+
+## Contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). The goal is useful, transferable concepts, not a catalogue of technical slang.
+
+**Status:** v0.1 draft. Interpretations are proposed conventions, not experimentally established guarantees. Licensing is pending maintainer selection.
